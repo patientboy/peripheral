@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <!-- Peripheral: near-black tile, three windows side by side in depth, one signal disc. -->
+  <rect x="100" y="100" width="824" height="824" rx="184" fill="#0a0a0a"/>
+  <rect x="226" y="236" width="420" height="320" rx="44" fill="none" stroke="#ffffff" stroke-opacity="0.35" stroke-width="36"/>
+  <rect x="302" y="324" width="420" height="320" rx="44" fill="#0a0a0a" stroke="#ffffff" stroke-opacity="0.6" stroke-width="36"/>
+  <rect x="378" y="412" width="420" height="320" rx="44" fill="#0a0a0a" stroke="#ffffff" stroke-width="36"/>
+  <circle cx="704" cy="506" r="40" fill="#fa3603"/>
+</svg>
